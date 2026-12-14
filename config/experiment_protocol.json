@@ -1,0 +1,51 @@
+{
+  "dataset": "3v3r51nc3/eurocoin-vision-dataset",
+  "total_images": 96,
+  "split_manifest": "dataset_splits.csv",
+  "train_images": 54,
+  "validation_images": 21,
+  "test_images": 21,
+  "primary_metric": "mae",
+  "secondary_metric": "exact_count_accuracy",
+  "selected_method": "C1",
+  "max_image_dimension": 512,
+  "methods": {
+    "A": {
+      "min_area": 100
+    },
+    "B": {
+      "min_area": 100,
+      "clahe_clip_limit": 2.0,
+      "clahe_tile_grid": [
+        8,
+        8
+      ],
+      "morphology_kernel": [
+        3,
+        3
+      ]
+    },
+    "C1": {
+      "min_area": 100,
+      "distance_ratio": 0.35,
+      "min_peak_distance": 20,
+      "distance_smoothing_sigma": 3
+    },
+    "ColorShape": {
+      "min_area": 100,
+      "max_area": 8000,
+      "min_circularity": 0.65
+    }
+  },
+  "illumination_experiment": {
+    "type": "simulated_intensity_variation",
+    "brightness_factors": [
+      0.6,
+      0.8,
+      1.0,
+      1.2,
+      1.4
+    ],
+    "note": "Not equivalent to measured physical illumination"
+  }
+}

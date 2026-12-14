@@ -1,0 +1,17 @@
+scene_group,method,images,mae,mean_signed_error,exact_accuracy
+light_surface_dense,A,9,9.666666666666666,-8.555555555555555,0.0
+light_surface_dense,B,9,7.666666666666667,-3.6666666666666665,0.0
+light_surface_dense,C1,9,4.333333333333333,-3.4444444444444446,22.22222222222222
+light_surface_dense,ColorShape,9,10.0,-10.0,11.11111111111111
+light_wood_surface,A,2,3.0,3.0,0.0
+light_wood_surface,B,2,9.0,9.0,0.0
+light_wood_surface,C1,2,3.5,-3.5,0.0
+light_wood_surface,ColorShape,2,0.5,-0.5,50.0
+textured_white_surface,A,6,0.8333333333333334,0.5,33.33333333333333
+textured_white_surface,B,6,1.8333333333333333,1.5,33.33333333333333
+textured_white_surface,C1,6,6.333333333333333,0.6666666666666666,0.0
+textured_white_surface,ColorShape,6,4.0,-4.0,0.0
+white_surface_A,A,4,3.25,-3.25,25.0
+white_surface_A,B,4,2.25,1.25,0.0
+white_surface_A,C1,4,0.75,0.25,25.0
+white_surface_A,ColorShape,4,3.75,-3.75,0.0
